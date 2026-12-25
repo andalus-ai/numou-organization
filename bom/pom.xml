@@ -7,15 +7,15 @@
 
     <parent>
         <groupId>tech.kayys.numou</groupId>
-        <artifactId>numou-framework</artifactId>
+        <artifactId>numou-organization</artifactId>
         <version>0.1.0-SNAPSHOT</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
 
-    <artifactId>numou-bom</artifactId>
+    <artifactId>numou-organization-bom</artifactId>
     <packaging>pom</packaging>
 
-    <name>Numou Platform BOM</name>
+    <name>Numou Organization BOM</name>
     <description>
         Version alignment for the Numou Foundation and composable
         bounded-context modules. Import this BOM in products instead of
